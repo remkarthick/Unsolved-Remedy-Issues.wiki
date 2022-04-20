@@ -4,7 +4,7 @@
 
 ***
 
-## 2. DWP Catalog request returns Fault status with error "item with name 2 is not found
+## 2. DWP Catalog request returns Fault status with error "item with name 1 is not found
 **While submitting a DWP Catalog request, it got created with a fault status. The error displayed was item with name 1 is not found.****
 > Answer : In Build Input Set you may be passing a Integer value to the Dropdown Field rather than using a String value to the dropdown. It looks like we have to pass String to remedy enum fields.
 
